@@ -3,8 +3,6 @@ on:
   workflow_run:
     workflows: ["Manet merge gate","Test Build"]
     types: [completed]
-  pull_request_target:
-    types: [opened, synchronize, reopened, ready_for_review, labeled, unlabeled, edited]
   pull_request_review:
     types: [submitted, dismissed]
   # Low-frequency fallback for dependencies and resolved conversations that
